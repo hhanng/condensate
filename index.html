@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>condensate</title>
+  <link rel="stylesheet" href="style.css?v=33" />
+</head>
+<body>
+  <video id="mirror-video" autoplay muted playsinline></video>
+  <canvas id="fog-canvas"></canvas>
+  <canvas id="hand-debug-canvas"></canvas>
+
+  <div id="debug-panel">
+    <div id="debug-panel-header">
+      <span id="brand">condensate</span>
+      <button id="toggle-debug" class="toggle-btn" type="button">Hide debug</button>
+    </div>
+
+    <div id="debug-content">
+      <div id="status-bar">
+        <span class="status-pill" id="mic-status">mic: idle</span>
+        <span class="status-pill" id="webcam-status">webcam: idle</span>
+        <span class="status-pill" id="hand-status">hand: idle</span>
+      </div>
+
+      <div id="volume-meter-box">
+        <div class="meter-label">mic RMS</div>
+        <div id="volume-meter">
+          <div id="volume-meter-fill"></div>
+          <div id="volume-meter-threshold"></div>
+        </div>
+        <div class="meter-label" id="volume-meter-value">0.000</div>
+      </div>
+
+      <div id="pinch-indicator-box">
+        <div class="meter-label">
+          <span>pinch</span>
+          <span id="pinch-value">–</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="blow-flash"></div>
+
+  <div id="countdown-overlay"></div>
+
+  <div id="capture-bar">
+    <button id="capture-button" type="button" aria-label="Take photo"></button>
+    <div id="capture-label">Tap to capture (3s)</div>
+  </div>
+
+  <script src="script.js?v=33" type="module"></script>
+</body>
+</html>
